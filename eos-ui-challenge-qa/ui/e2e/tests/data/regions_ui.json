@@ -1,0 +1,18 @@
+{
+  "Eagle Ford": [
+    { "job_name": "Eagle Ford Beta", "status": "PLANNED", "region": "Eagle Ford", "days": "30", "complete": "0%" },
+    { "job_name": "Eagle Ford Zeta", "status": "ON HOLD", "region": "Eagle Ford", "days": "15", "complete": "18%" }
+  ],
+  "Haynesville": [
+    { "job_name": "Haynesville Gamma", "status": "COMPLETE", "region": "Haynesville", "days": "20", "complete": "100%" },
+    { "job_name": "Haynesville Eta", "status": "ACTIVE", "region": "Haynesville", "days": "40", "complete": "50%" }
+  ],
+  "Marcellus": [
+    { "job_name": "Marcellus Epsilon", "status": "PLANNED", "region": "Marcellus", "days": "25", "complete": "0%" },
+    { "job_name": "Marcellus Theta", "status": "COMPLETE", "region": "Marcellus", "days": "18", "complete": "100%" }
+  ],
+  "Permian": [
+    { "job_name": "Permian Basin Alpha", "status": "ACTIVE", "region": "Permian", "days": "45", "complete": "62%" },
+    { "job_name": "Permian Basin Delta", "status": "ACTIVE", "region": "Permian", "days": "60", "complete": "35%" }
+  ]
+}

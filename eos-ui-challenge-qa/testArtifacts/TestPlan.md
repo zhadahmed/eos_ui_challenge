@@ -60,7 +60,7 @@ Riskiest Areas
 
 Out of scope:
 
-Unit Testing
-Auth Requirments
-Peformance or load testing
-Cross Browswer due to time contraints testing Chrome(also in real world scenario would check the userbase and thier usage data on broswers)
+-Unit Testing
+-Auth Requirements
+-Peformance or load testing
+-Cross Browser due to time constraints testing Chrome(also in real world scenario would check the userbase and their usage data on browsers)

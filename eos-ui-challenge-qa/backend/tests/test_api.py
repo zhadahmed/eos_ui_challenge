@@ -6,8 +6,7 @@ from app.main import app
 client = TestClient(app, raise_server_exceptions=False)
 
 def test_get_all_jobs():
-    """- Verify all jobs return on load, with region and status query parameters
-"""
+    """- Verify all jobs return on load, with region and status query parameters"""
     response = client.get("/api/jobs")
     assert response.status_code == 200
     assert isinstance(response.json(), list)
