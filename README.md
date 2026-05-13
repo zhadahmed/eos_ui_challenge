@@ -1,4 +1,4 @@
-Test Plan: (high level)
+**Test Plan: (high level)**
 - What you intend to test and in what order
 - What tooling are you using and why
 - What do you consider the riskiest areas of this feature
@@ -12,9 +12,9 @@ Using Fast API and Pytest
 
 The front-end test will test each specific section on the job status summary page
 
-Test Scope and Order:
+**Test Scope and Order:**
 
-1. Api layer: based on the endpoints provided
+**1. Api layer: based on the endpoints provided**
 
 Jobs 
 
@@ -37,7 +37,7 @@ Get Job
 - Verify status codes, i.e., 200, and confirm 404 for invalid
 - Verify looking up a specific job by its ID
 
-2. E2E and UI validation
+**2. E2E and UI validation**
 
 Once the API is verified, the next plan of action is to use the existing playwright test to identify the dashboard(s)
 - Positive Testing (i.e, the happy path
@@ -46,7 +46,7 @@ Once the API is verified, the next plan of action is to use the existing playwri
 - Verify API and UI data are in sync
 -
 
-Riskiest Areas
+**Riskiest Areas**
 
 - API names in backend and issues with casing 
 - How the API handle NULL handling in region selection? Do the backend and frontend sync in this scenario
@@ -58,7 +58,7 @@ Riskiest Areas
  If future statuses are updated and it does not follow this paradigm, the code lose its styling, API will send the data fine and frontend will display it but there will be a UI bug.
 
 
-Out of scope:
+**Out of scope:**
 
 - Unit Testing
 - Auth Requirements
